@@ -1,4 +1,4 @@
-# Welcome to the SSR-Smart-Shooting-Range wiki!
+# Welcome to the SSR wiki!
 ## SSR Vision
 <img align="right" width="150" height="150" src="https://user-images.githubusercontent.com/16168414/49344554-a38de680-f681-11e8-8eb4-be05a1634ce0.png"> <br />
 
