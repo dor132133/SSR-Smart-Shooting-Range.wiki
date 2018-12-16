@@ -30,30 +30,31 @@ Realization of the project's ultimate goals:
 
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
-| 1 | Lack of communication between team members. | Medium | Use both Face-to-Face meeting, WhatsApp group and online chat to communicate between the group members. Schedule at least three meeting to go over the products of each group member.
-| 2 | Project scope extends beyond course limits. | High | Reach complete understanding between client, project team and course management regarding expectations, abilities and project requirements.
+| 1 | Wrong working plan design. | High | Clearly define goals, sub-goals and milestones placing.
+| 2 | Project scope extends beyond project limits. | High | Reach complete understanding between client,project programmer and project Supervisor regarding expectations, abilities and project requirements.
 | 3 | Working with new tools in an unfamiliar environment | Medium | Getting familiar with the software tools used for development by attending classes, hands down experience, and various tutorials. 
 | 4 | Change requirements | Medium | The client changes its requirements in such a way that shifts the timetable of the project or defines the project as not meeting client's requirements.
-| 5 | Incorrect system size assessment | High | Because of lack of communication between team members and the client, The system might be more complex and bigger than we thought at first.
+| 5 | Incorrect system size assessment | High | Provide the main requirements by adjusting them to constraints.
 | 6 | Communicating with the customer | Medium | The customer is busy and it can cause delay on development, if the product is as expected or not. the answers can be delayed and it will influence the whole project.
-| 7 | Incorrect estimates of response time | Medium  | Incorrect assessment of system response time due to low network performance. If the application will be too slow it will not be useful for the target audience.
+| 7 | Dependence on multiple hardware components | High | Interfacing between different hardware components and using many communication protocol increases the likelihood of communication falls.
 | 8 | Too many errors during testing | Medium | Finding too many bugs during testing can delay the termination of the current iteration in such a way that can delay the termination of the project in time.
 | 9 | Use new technology | High | As a result of the client reiquirements we need to create Text-to-Speech system, for now there is [almagu](https://www.almagu.com/) srevice that maybe we can use us |
+| 10 | Real Time reasponse | Medium |Control of mechanical and electronic components should reasponse in a short times.| 
 
 <br/>
 
 ## Development
 ### Tools
 
-1. Node-JS Cluster
+1. Node-JS services platform programmed by javascript
 
-2. Web-Service - RESTful-API 
+2. Web-Server - RESTful-API service
 
-3. MongoDB as database
+3. MongoDB as database service
 
-4. ESP - Mirco-controller
+4. ESP - Mirco-controller programmed by c/c++
 
-5. Angular2 - Hybrid App
+5. Angular2.5 workframe - Hybrid App programmed by TypeScript
 
 ### Version Control
 We maintain our code using [GitHub](https://github.com/DavidDr90/Hadasa-Rehabilitation) system.
