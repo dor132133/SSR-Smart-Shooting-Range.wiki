@@ -43,54 +43,5 @@ Created:
 * create some primary db collections.
 
 ### Next Iteration Planning
-The first iteration planning can be found [here](https://github.com/DavidDr90/Lets-Talk/wiki/Iter1-MVP-Serve-Side)
+The first iteration planning can be found [here](https://github.com/dor132133/SSR-Smart-Shooting-Range/wiki/Iteration1)
 
-
-
-
-
-
-
-
-
-
-
-
-<!--
-### Content
-* [Iteration Goals](#Iteration-Goals)
-* [Team Roles](#Team-Roles)
-* [Task Management](#Task-Management)
-* [Documentation](#Documentation)
-* [Meeting Summaries](#Meeting-Summaries)
-* [Retrospective](#Retrospective)
-* [Process, Methods & Tools](Process-Methods--Tools)
-* [Next Iteration Planning](#Next-Iteration-Planning)
-
-## Iteration Goals
-
-
-## Team Roles
-
-## Task Management
-#### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
-#### Total Estimation
-#### Screen shots
-
-## Documentation
-Example running on this [website](https://lets-talk-90356.firebaseapp.com/)
-
-## Meeting Summaries
-
-## Retrospective
-### Process, Methods & Tools
-Used NodeJs platform project writing in JavaScript. 
-
-Created:
-* Setup a basic rest-api server
-* First communication with db 
-* create some primary db collections.
-
-## Next Iteration Planning
-- Link to [[Iter1-MVP-XXX]] page
--->
