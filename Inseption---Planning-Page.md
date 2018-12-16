@@ -51,7 +51,7 @@ Realization of the project's ultimate goals:
 
 3. MongoDB as database
 
-4. Arduino - MC
+4. ESP - Mirco-controller
 
 5. Angular2 - Hybrid App
 
