@@ -8,7 +8,7 @@ Checking the product and ask the customer for each step of development, get his 
 ### Initial Features List and Planning
 
 Realization of the project's ultimate goals:
-- Control and control of the hardware in the firing range: moving targets and sensors
+- Control of all shooting range hardware components: moving targets and sensors
 - Accessible and dynamic management of the range.
 - Documentation of assignment scenarios
 - Issuing reports and tables of information
