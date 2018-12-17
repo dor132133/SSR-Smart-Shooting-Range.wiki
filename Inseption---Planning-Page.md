@@ -8,14 +8,14 @@ Checking the product and ask the customer for each step of development, get his 
 ### Initial Features List and Planning
 
 Realization of the project's ultimate goals:
-- Control of all shooting range hardware components: moving targets and sensors
+- Mechanical control of all shooting range hardware components: moving targets and sensors
 - Accessible and dynamic management of the range.
 - Documentation of assignment scenarios
 - Issuing reports and tables of information
 
 1. Establishing the project environment, which includes hardware and software components, according to the needs of the system, environmental constraints and economic constraints.
-2. Selectors, micro controllers, motors and sensors
-3. Select appropriate communication protocols
+2. Selection of micro controllers, motors and sensors
+3. Selection of appropriate communication protocols
 4. Setting Up a Web Server
 5. Establishing a database service
 6. Developing a hybrid application for shooting range management
