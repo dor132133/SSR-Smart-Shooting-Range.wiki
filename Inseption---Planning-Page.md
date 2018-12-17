@@ -38,7 +38,7 @@ Realization of the project's ultimate goals:
 | 6 | Communicating with the customer | Medium | The customer is busy and it can cause delay on development, if the product is as expected or not. the answers can be delayed and it will influence the whole project.
 | 7 | Dependence on multiple hardware components | High | Interfacing between different hardware components and using many communication protocol increases the likelihood of communication falls.
 | 8 | Too many errors during testing | Medium | Finding too many bugs during testing can delay the termination of the current iteration in such a way that can delay the termination of the project in time.
-| 9 | Use new technology | High | As a result of the client reiquirements we need to create Text-to-Speech system, for now there is [almagu](https://www.almagu.com/) srevice that maybe we can use us |
+| 9 | Use new technology | High | As a result of the client reiquirements it been ask to create a relistic shooting range, which functions and responds to combat operations in the field while integrating a control system |
 | 10 | Real Time reasponse | Medium |Control of mechanical and electronic components should reasponse in a short times.| 
 
 <br/>
