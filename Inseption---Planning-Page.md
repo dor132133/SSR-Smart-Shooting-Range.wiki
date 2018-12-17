@@ -31,15 +31,15 @@ Realization of the project's ultimate goals:
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
 | 1 | Wrong working plan design. | High | Clearly define goals, sub-goals and milestones placing.
-| 2 | Project scope extends beyond project limits. | High | Reach complete understanding between client,project programmer and project Supervisor regarding expectations, abilities and project requirements.
+| 2 | Project scope extends beyond project limits. | High | Reach complete understanding between client, project programmer and project Supervisor regarding expectations, abilities and project requirements.
 | 3 | Working with new tools in an unfamiliar environment | Medium | Getting familiar with the software tools used for development by attending classes, hands down experience, and various tutorials. 
 | 4 | Change requirements | Medium | The client changes its requirements in such a way that shifts the timetable of the project or defines the project as not meeting client's requirements.
 | 5 | Incorrect system size assessment | High | Provide the main requirements by adjusting them to constraints.
 | 6 | Communicating with the customer | Medium | The customer is busy and it can cause delay on development, if the product is as expected or not. the answers can be delayed and it will influence the whole project.
-| 7 | Dependence on multiple hardware components | High | Interfacing between different hardware components and using many communication protocol increases the likelihood of communication falls.
+| 7 | Dependence on multiple hardware components | High | Interfacing between different hardware components and using many communication protocols increases the likelihood of communication falls.
 | 8 | Too many errors during testing | Medium | Finding too many bugs during testing can delay the termination of the current iteration in such a way that can delay the termination of the project in time.
-| 9 | Use new technology | High | As a result of the client reiquirements it been ask to create a relistic shooting range, which functions and responds to combat operations in the field while integrating a control system |
-| 10 | Real Time reasponse | Medium |Control of mechanical and electronic components should reasponse in a short times.| 
+| 9 | Use new technology | High | As a result of the client reiquirements it been ask to create a realistic shooting range, which functions and responds to combat operations in the field while integrating a control system |
+| 10 | Real Time reasponse | Medium |Control of mechanical and electronic components should reasponse in a short time.| 
 
 <br/>
 
