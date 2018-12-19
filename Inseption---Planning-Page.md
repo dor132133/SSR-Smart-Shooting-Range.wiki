@@ -38,10 +38,29 @@ Realization of the project's ultimate goals:
 | 6 | Communicating with the customer | Medium | The customer is busy and it can cause delay on development, if the product is as expected or not. the answers can be delayed and it will influence the whole project.
 | 7 | Dependence on multiple hardware components | High | Interfacing between different hardware components and using many communication protocols increases the likelihood of communication falls.
 | 8 | Too many errors during testing | Medium | Finding too many bugs during testing can delay the termination of the current iteration in such a way that can delay the termination of the project in time.
-| 9 | Use new technology | High | As a result of the client reiquirements it been ask to create a realistic shooting range, which functions and responds to combat operations in the field while integrating a control system |
-| 10 | Real Time reasponse | Medium |Control of mechanical and electronic components should reasponse in a short time.| 
+| 9 | Use new technology | High | As a result of the client reiquirements it been ask to create a realistic shooting range, which functions and responds to combat operations in the field while integrating a control system 
+| 10 | Real Time reasponse | Medium |Control of mechanical and electronic components should reasponse in a short time.
 
 <br/>
+
+### Work Plan
+|   | Misson | Description | Date |
+|---|--------|-------------|------|
+| 1 | Meeting with the client | Introduce meeting with the client, talking about the problem | 10.13.18
+| 2 | Second Meeting with the client.|Solutions suggestions | 10.22.18
+| 3 | Micro controllers, motors and sensors|Selection of mechanical and electrical components. | 11.01.18
+| 4 | Hardware Control. | Mechanical control of all shooting range hardware components: moving targets and sensors | 11.11.18
+| 5 | First design of project environment. | Includes hardware and software components, according to the needs of the system, environmental constraints and economic constraints. | 11.30.18
+| 6 | Project architecture design | Primary project architecture design – according to client requirements | 12.06.18
+| 7 | Software architecture design | Primary software architecture design – according to client requirements | 12.12.18
+| 8 | Report #1 project proposal | Start working on project proposal | 12.20.18
+| 9 | Setting up a web server | The main services integrator, RESTful - API | 12.21.18
+| 10 | Database | Establishing a database service. | 12.25.18
+| 11 | Web-server and DB integration | Create collection and insert documents to db using web server | 12.6.18 
+| 12 | First ESP and Main server communication  | Configured the ESP to be able communicate external internet network.                                                              Mobile app. | 01.03.19
+| 13 | Start mobile application components & pages | Start writing mobile application | 01.12.19
+| 14 | Version 1.0 | Report #2, presentation and video | 01.20.19 End of semester
+
 
 ## Development
 ### Tools
