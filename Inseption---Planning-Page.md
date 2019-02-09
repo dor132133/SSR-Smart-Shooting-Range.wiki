@@ -75,9 +75,6 @@ Realization of the project's ultimate goals:
 
 5. Angular2.5 workframe - Hybrid App programmed by TypeScript
 
-### Version Control
-We maintain our code using [GitHub](https://github.com/DavidDr90/Hadasa-Rehabilitation) system.
-
 ### Initial Architecture
 ![DeploymentDiagram1.0](https://user-images.githubusercontent.com/16168414/50044362-f3f64280-008a-11e9-975c-c27f14513171.png)
 
