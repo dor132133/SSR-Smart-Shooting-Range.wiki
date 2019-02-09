@@ -1,6 +1,6 @@
-The project is an end to end, command and control system designed to manage, improve and gets high performance of a warrior shooting trainning process.
-This project will allow the shooting range trainers to track in real time all the shooting shots of the fighter to monitor his performance, issue reports and reach conclusions accordingly.
-This system will able the trainers to focus on the fighter's weaknesses, thereby improving and accelerating his training process.
+The project is an end to end, command and control system designed to manage, improve and gets high performance of a 'warrior' shooting trainning process.
+This project will allow the shooting range trainers to track in real time all the shooting shots of the warrior to monitor his performance, issue reports and reach conclusions accordingly.
+This system will able the trainers to focus on the warrior's weaknesses, thereby improving and accelerating his training process.
 
 The detailed SRS document is presented below:
 
