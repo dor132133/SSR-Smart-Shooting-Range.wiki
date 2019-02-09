@@ -14,6 +14,7 @@ The other goals are:
 * Implement the main server services- including RESTful API and Database.
 * Test and check the capabilties of the writen main server by using client side.
 *
+![DeploymentDiagram1.0](https://user-images.githubusercontent.com/16168414/52521659-23888c00-2c83-11e9-92e1-0f65b4bf855d.png)
 
 ## Task Management
 ### Issues and boards
