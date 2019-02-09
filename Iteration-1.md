@@ -40,6 +40,19 @@ Created:
 * First communication with db 
 * Create db collections according to the project classes and relationships.
 
+### Strengths in this iteration:
+High motivation - The chances of planning are reasonable
+
+### Inertia weaknesses:
+Failure to give proper time for some of the tasks that look small but are not.
+The integration of explore and learn the technologies while achieving the requiered goals.
+
+### Testing Method:
+Testing the program of the server side by sending requests and resposne by log the data to the console debugger. To every function I create, I log to the console that the function has been called and the data which it get and post (if exists)
+
+### Project progress:
+Until now I have finished the beginning of the project. I hope that the project will continue to progress correct rhythm to be ready for the final deadline. Product Status Now: I have a general working functionalities and communication according to the planed infrustructures of the server side.
+
 ### Next Iteration Planning
 Iteration number 2 planning can be found [here](https://github.com/dor132133/SSR-Smart-Shooting-Range/wiki/Iteration2)
 
