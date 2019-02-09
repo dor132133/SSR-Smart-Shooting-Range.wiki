@@ -46,12 +46,6 @@ The prototype at this point includes the general application structure, includin
 
 בהצלחה :)
 
-
-## Retrospective
-### Process, Methods & Tools
-Used Ionic to product the phrases and category components. 
-With Ionic every mobile divice can enter this web-app and get a compatible view to the device.
-
 ## Retrospective
 ### Process, Methods & Tools
 Used NodeJs platform project writing in JavaScript. 
