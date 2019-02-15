@@ -8,7 +8,7 @@ This iteration, I will dive into the system units, according to the initial arch
 Write and initial the backend side of the system and implement the communication protocols between it's components. 
 
 The other goals are:
-* Research more about the project context in order to be more familier and knowledgeable.
+* Research more about the project context in order to be more familiar and knowledgeable.
 * Collect and add new ideas of relevant features to the project solutions list.
 * Setup the backend infrustructures, Installations of OS, services containers and relevant programming languages independenties.  
 * Implement the main server services- including RESTful API and Database.
