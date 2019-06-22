@@ -1,4 +1,3 @@
-# Iter2 - WEB App & UI
 
 ## Opening:
 Iteration 2 is about the client side. control and operation application.
