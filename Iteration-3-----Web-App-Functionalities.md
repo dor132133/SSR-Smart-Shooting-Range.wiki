@@ -22,6 +22,11 @@ in real time.
 | 5 | Launch session in real time: open websocket against the microcontroller |
 | 6 | Improve the design |
 
+## new session use-case
+![Main app use case](https://user-images.githubusercontent.com/16168414/59978015-a847c700-95e0-11e9-91d6-65e6c147df27.png)
+## DB integration use-case
+![Main app use case](https://user-images.githubusercontent.com/16168414/59978016-a847c700-95e0-11e9-844a-8e76dd4d8b06.png)
+
 ## Related documentations
 - Use cases of each feature are listed in our [SRS wiki page](https://github.com/DavidDr90/Lets-Talk/wiki/SRS).
 - Class diagram and CRC cards of our data base can be found in our [SDS wiki page](https://github.com/DavidDr90/Lets-Talk/wiki/Software-Design-Specification).
