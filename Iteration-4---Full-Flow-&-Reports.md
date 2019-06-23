@@ -78,56 +78,44 @@ _**screenshots od the main screens of the application:**_
 
 # Project Summery and Conclusions
 
-
-
-
 ### How is the system delivered to the customer
-The customer recieved an APK file for download the application to an Android phone, and a User Manual for with instruction to how installing the application and how to use the application and her functionallity in hebrew with screenshots of the different screens and functions of the application.
-<br/>
-link for the [user guide](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/%D7%9E%D7%93%D7%A8%D7%99%D7%9A%20%D7%9C%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9%20%D7%91%D7%A2%D7%91%D7%A8%D7%99%D7%AA.docx).
-<br/>
-Link for the APK file: [Link](https://github.com/DavidDr90/Lets-Talk/blob/master/Wiki%20Stuff/Lets-talk.apk).
-<br/>
-For download the application to IOS phones, the client need to upload the application to the app store of apple.
+The customer, a shooting range company, recieved user id and password to be able to use the system.
+All the system's services are deploy to AWS instances and accessible to the world using an API gateway, as already said only system id's will be able to reach the application. The app is a web application, which mean it's accessible from any device which have browser http client app such a PC, tablet and smartphones.
+
+
 ### Main lessons from the project
 * The most important thing in the project is the division of labor. Planning the whole development process before start working is critical and affecting on many (if not all) of the project's components.
-* We learned that it has to be one member of the team, which will manage the project along all the way and be responsible of deciding which part of the work every one of the team members will get, consulting the other member of the team in the weekly meetings.
-* Along the developing processes, we dealt with the problem of lack of planning, and therefore, we had to make a lot of unexpected changes on the way.
+* An end to end project, writing by one person, I learned that it has to be form work combining Agile and Waterfall together all the way and be responsible of deciding task priorities.
+* Along the developing processes, I dealt with the problem of lack of planning, and therefore, I had to make a some of unexpected changes on the way.
 
 
-### Reflecting on the project and the entire course
+### Reflecting on the project
 
 #### The Good:
-* We found github as a very convenient tool to run a project on, from the beginning to the final product. The git and github platform is very powerful and helpful tool, its caused to work to be easier. at the beginning of the course we did not know how to use it, and because of it, it caused us a lot of problems, we weren't in synchronized with each other, we did double work and when we learn how to use gituhb all this problem disappear and we have gotten more synchronized each other, its help us a lot during the project.<br/>
-**Therefor in our opinion because of the importance of this platform the course should focus on how to use it right in the beginning of the semester.**
-* We feel that we choose a good length for each iteration. At the beginning it was harder, but with the progress in the project it became easier. On average we can say that we sufficed to finish the tasks we intended for each iteration and that we found the score method to be extremely effective.
-* We can say that all the values we decided on, at the beginning of the project, were kept. We all tried to respect each other and to be honest and loyal. When something didn't go as planned, all team members were patient and tried to understand what is the reason for the delay.
+* I found github as a very convenient tool to run a project on, from the beginning to the final product. The git and github platform is very powerful and helpful tool, its caused to work to be easier. at the beginning of the course I used git only as an backup tool. During the project I realize the power of branching and learned how to use features branch concepts as a way of controling and synchronizing my programming journey .<br/>
+
+* I feel that I choose a good length for each iteration. At the beginning it was harder, but with the progress in the project it became easier. On average I can say that I sufficed to finish the tasks I intended for each iteration and that I found the score method to be extremely effective.
+* I can say that all the values I decided on, at the beginning of the project, were kept. I stick and respect the plannes. When something didn't go as planned,  I was patient and tried to understand what is the reason for the delay.
 
 #### The Bad:
-* Since no team member has work in a group before and we did not have the experience at working in a project of this magnitude, at the beginning of the project, it was challenging to coordinate and cooperate. As the project progressed, the team work has improved, we learned to recognize each member weaknesses and strengths and assign the tasks accordingly.
-* During the project we were exposed to several new technologies include: angular 2, ionic framework and cordova platform. Since no team member had experience with these technologies, we had to put aside some time dedicated to understand the manner of using them and how to tie them together, and bring the project to its final completed state.<br/>**We think that the course materials and course stuff should give more information about the technologies that the students is using, we felt that we learn more on how to write the project from YouTube videos then the course stuff. Has the technologies are improve so the course materials should be.**
-
-* Working with the client during the project we had suffered from misunderstanding and miscommunication with the client and the client requirements. It crucial to make sure that the client is know the scale of the project and that his requirements can be accomplish in the project time.
+* Since this is my first end2end programming system that also combine hardware devices, it was hard to integrate all parts and establish a full connections scenarios with different communication protocols.
+* During the project I was exposed to several new technologies include: angular 2, arduino hardware platform and node.js framwork. Since I had no experience with these technologies, I had to put aside some time dedicated to understand the manner of using them and how to tie them together, and bring the project to its final completed state.<br/>
+* App design, I'm not a graphic desinger and designning wasn't one of the project's requerments, but since a big part of the project is a controling app, it was important to work a bit on the UI and UX which found out very hard and long time consuming.
+* Working with the client during the project I had suffered from misunderstanding and miscommunication with the client and the client requirements. It crucial to make sure that the client is know the scale of the project and that his requirements can be accomplish in the project time.
 
 #### The Ugly (Conclusions):
-* **In the course lessons we repeat on old courses material like UML and project management that we already learn in several courses in the past, additionally the course team neglected some very important issues like how to write efficient code in Angular 2 or ionic, or how to develop the project in the right way.  Therefor in our opinion the course should mainly focus on how to write the project right then how to mange it** 
+Done so far - An end to end system, intergrating three units following specifics communication and data transfer scenarios. From now on the SR companies can follow all SR sessions and trainee records and accordingly build a personal trainning plannes with an appropriate and precise feedback reports. 
 
-* Major part of the course is to work with a real client, for now the students first meat with the client representative during the first week of the semester and then it takes another week or so until the clients assign to each team of students and only then the team can make an appointment with their client to talk about the project and what the client need and want. In that time in the course the team need to write several pages in the wiki, and in the real world the team didn't yet meet with the client as a result of that the first several pages is never really related to the project or the client request.  <br/> 
-**In our opinion the students should meet with the client as soon as possible, even in the last few weeks of the  previous semester, and after the students choose there project they can meet with the client before the semester start and the planing assignments and process will be real and can benefit the project in the end.**
+The integration of explore and learn the technologies while achieving the required goals is the main challenge. I learned to repeat the original design and validate it with the facts, each step of progress, tested. 
+Not ones I failure to give proper time for some of the tasks that look small but are not.  Re-schedule the board tasks, and give priority dynamically, is very important. Another important conclusion is, inform the customer after each feature completion. Ensure his satisfaction within the current design requirements.
 
 ### Worked Well:
-Team work. we always stayed in touch, helped each other, connected by mails, whatsapp and meeting in college. We always made sure that all the tasks are about to be finished at time and helped each other if we saw that it didn't.
+The Main goal was defined well, Each system unit role was clear. This fact helped the programming process goes relatively fast. The foundations of each unit were programmed well, which cause deal with the actualy requerment use-cases and reach the client interfaces matter, faster. 
 
 ### NOT Worked Well:
-At the beginning the communication with the client was a little slow. It took time for the client to respond to emails and phone calls so the progress was slower. And even after we set with the client and decide on what we should do and how the app will be, the requests we ask from the client, like pictures or audio files to the app, did not answer until the last month of the project.
+At the beginning the communication with the client was a little slow. It took time for the client to understand the development challenges and to adjust his requirements to reallity in time and resources. Also the client responds to emails and phone calls was slower. And even after I set with the client and decide on what I should do and how the app will be, the requests I asked from the client, like SR session scenarios details, did not immediately answered.
 
-### Course Summary:
-The course has given us knowledge and instruments in planning, designing and executing a project of this magnitude from its inception to a working production state. In the course we exposed to a various new technologies that was unfamiliar for us, we learn how to work as a team on a source control (git and github) environment in an appropriate way. We also learn how to work with a real client and how to match his request with the team ability and with the right technology tools for accomplish the project in time and with all the demands.
 
-### What Next?
-As part of the client request our project is only the beginning of this app, the client will get all the necessary information we have in the open source code in github and the firebase storage and data base and could continue developing the app in the future.
-
-### Future plans for the product
-**We do not have any plans to continue the project in the future.** <br/>
-The client will continue developing the app in the future with another team.
+### What's Next?
+As part of the client request my project is only the beginning of this app, the client will get all the necessary usage information and start using and feeling the system outputs in real scenarions. This is version #1 and I'm definitely knows as more as the system will be in use the requirments will change.
 
