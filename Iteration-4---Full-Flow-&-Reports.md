@@ -8,7 +8,7 @@ After this iteration I will deliver the app to the client to test on a real SSR 
 - Finish all the issues.
 - Fix all the bugs.
 - Finish designing the app.
-- Deploy the server services and the app to a privet AWS account.
+- Deploy the server services and the app to a private AWS account.
 - Deliver the app to the client.
 
 
