@@ -16,6 +16,9 @@ Iteration 2 is about the client side. control and operation application.
 | 4 | Session launch page |
 | 5 | Add new warrior/team/userpage dialogs |
 
+## Web app main goal use-case
+![Main app use case](https://user-images.githubusercontent.com/16168414/59978017-a8e05d80-95e0-11e9-998e-d6285934c55f.png)
+
 ## Related documentations
 - Use cases of each feature are listed in our [SRS wiki page](https://github.com/dor132133/SSR-Smart-Shooting-Range/wiki/SRS---Specification-Software-Requirements).
 - Class diagram and CRC cards of our data base can be found in our [SRS wiki page](https://github.com/dor132133/SSR-Smart-Shooting-Range/wiki/SRS---Specification-Software-Requirements).
