@@ -1,4 +1,4 @@
-# WEB App - functionalities 
+# WEB App - Functionalities 
 
 ## Opening:
 Iteration 3 is about implements all app functionaliteis, integration with the main server and db, and launch SR session 
